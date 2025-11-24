@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My ToDoList App</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="index.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="grid-box">
+      <header style="grid-area: header">
+        <h1>ToDo List</h1>
+        <div class="search-box">
+          <label for="search-input"
+            ><i class="fa-solid fa-magnifying-glass"></i
+          ></label>
+          <input type="text" placeholder="Search here ..." id="search-input" />
+        </div>
+      </header>
+
+      <div
+        class="box tasks-list-box"
+        style="grid-area: task-list-box"
+        id="task-list-container"
+      >
+        <h2>My Tasks</h2>
+        <ul>
+          <div id="task-list"></div>
+          <div id="done-task"></div>
+        </ul>
+      </div>
+
+      <div class="box new-task-box" style="grid-area: new-task-box">
+        <h2>Add New Task</h2>
+        <input
+          type="text"
+          id="task-title"
+          placeholder="Task Title"
+          class="input"
+        />
+        <textarea
+          rows="15"
+          cols="20"
+          id="task-description"
+          placeholder="Description"
+          class="input"
+        ></textarea>
+        <input
+          type="date"
+          id="task-date"
+          placeholder="Add Date"
+          class="input"
+        />
+        <br />
+        <button type="button" class="add-btn" id="add-btn">Add Task</button>
+      </div>
+
+      <footer style="grid-area: footer">
+        <p>
+          Made by
+          <a href="https://github.com/rasoolrazavinia">Rasool Razavinia</a>
+        </p>
+      </footer>
+    </div>
+
+    <div class="popup-bg" id="edit-popup">
+      <div class="popup">
+        <input type="text" placeholder="Task Title" class="input" />
+        <textarea
+          rows="15"
+          cols="20"
+          placeholder="Description"
+          class="input"
+        ></textarea>
+        <input type="date" placeholder="Add Date" class="input" />
+        <button type="button" class="add-btn" id="edit-btn">Edit Task</button>
+      </div>
+    </div>
+    <div class="error-popup"></div>
+  </body>
+</html>
